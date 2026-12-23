@@ -2,43 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://quel-ecran-choisir.fr/27-ou-32-pouces.html</loc>
-    <lastmod>2026-09-09</lastmod>
+    <lastmod>2026-11-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://quel-ecran-choisir.fr/a-propos.html</loc>
+    <lastmod>2026-10-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://quel-ecran-choisir.fr/aoc-q27g2u.html</loc>
-    <lastmod>2026-09-09</lastmod>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://quel-ecran-choisir.fr/bureautique.html</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-10-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://quel-ecran-choisir.fr/confidentialite.html</loc>
+    <lastmod>2026-10-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://quel-ecran-choisir.fr/contact.html</loc>
+    <lastmod>2026-10-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://quel-ecran-choisir.fr/creation.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://quel-ecran-choisir.fr/ecran-24-ou-27-pouces.html</loc>
-    <lastmod>2026-09-09</lastmod>
+    <lastmod>2026-11-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://quel-ecran-choisir.fr/ecran-incurve-ou-plat.html</loc>
-    <lastmod>2026-09-09</lastmod>
+    <lastmod>2026-10-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://quel-ecran-choisir.fr/gaming.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -50,7 +68,7 @@
   </url>
   <url>
     <loc>https://quel-ecran-choisir.fr/lg-ultragear-27gp850p-b.html</loc>
-    <lastmod>2026-09-09</lastmod>
+    <lastmod>2026-10-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -61,8 +79,14 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://quel-ecran-choisir.fr/mentions-legales.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://quel-ecran-choisir.fr/pas-cher.html</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -74,12 +98,8 @@
   </url>
   <url>
     <loc>https://quel-ecran-choisir.fr/ultrawide.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-<url><loc>https://quel-ecran-choisir.fr/a-propos.html</loc></url>
-<url><loc>https://quel-ecran-choisir.fr/contact.html</loc></url>
-<url><loc>https://quel-ecran-choisir.fr/confidentialite.html</loc></url>
-<url><loc>https://quel-ecran-choisir.fr/mentions-legales.html</loc></url>
 </urlset>
